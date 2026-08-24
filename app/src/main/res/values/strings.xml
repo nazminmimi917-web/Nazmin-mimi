@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AM Power</string>
+    <string name="tagline">AI Trading Chart Scanner</string>
+    <string name="install_button">Install AM Power</string>
+    <string name="install_now">Install Now</string>
+    <string name="update_now">Update Now</string>
+    <string name="update_later">Later</string>
+    <string name="new_version_available">New Version Available</string>
+    <string name="download_complete">Download Complete ✓</string>
+    <string name="downloading">Downloading</string>
+</resources>
+
